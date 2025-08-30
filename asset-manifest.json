@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Mr.Pharmacist/static/css/main.a35ed08c.css",
+    "main.js": "/Mr.Pharmacist/static/js/main.ad3631af.js",
+    "index.html": "/Mr.Pharmacist/index.html",
+    "main.a35ed08c.css.map": "/Mr.Pharmacist/static/css/main.a35ed08c.css.map",
+    "main.ad3631af.js.map": "/Mr.Pharmacist/static/js/main.ad3631af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a35ed08c.css",
+    "static/js/main.ad3631af.js"
+  ]
+}

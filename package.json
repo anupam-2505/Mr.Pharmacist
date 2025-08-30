@@ -2,6 +2,7 @@
   "name": "mr_pharmist",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://anupam-2505.github.io/Mr.Pharmacist",
   "dependencies": {
     "@formspree/react": "^3.0.0",
     "@fortawesome/fontawesome-svg-core": "^7.0.0",
@@ -21,6 +22,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -43,6 +46,7 @@
     ]
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "tailwindcss": "^3.4.17"
   }
 }
